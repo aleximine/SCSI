@@ -22,9 +22,11 @@
     #doormat {
         padding: 20px 0;
     }
-    
     .flexbox article * {
       font-size: small;
+    }
+    .card-container {
+        width: 46%;
     }
 }
 
@@ -36,9 +38,11 @@
     #doormat {
         padding: 8px 0;
     }
-    
     .flexbox article * {
       font-size: small;
+    }
+    .card-container {
+        width: 100%;
     }
 }
 
