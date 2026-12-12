@@ -68,13 +68,20 @@ article {
 
 /* unvisited link */
 a:link {
-    color: #3ad5ff;
+  color: #3ad5ff;
 }
   
 /* visited link */
- a:visited {
-    color: #57FED2;
+a:visited {
+  color: #57FED2;
 }
+
+a:not([href]),
+a[href=''] {
+  color: #fe5757;
+  cursor: not-allowed;
+}
+
 
 pre {
   text-wrap-mode: wrap;
@@ -295,13 +302,59 @@ body::after {
 .hanging-indent {
   margin: 1em;
   margin-top: 42px;
+  padding: 0;
 }
 
-.hanging-indent p {
+.hanging-indent li {
   /* white-space: initial; */
   text-indent: -6ch;
   margin: 0 0 0 6ch;
+  list-style: none;
 }
+
+
+/* Tree Nodes */
+ul.tree, ul.tree ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+} 
+ul.tree ul {
+  margin-left: 10px;
+}
+
+ul.tree li {
+  text-indent: -6ch;
+  margin: 0 0 0 6ch;
+}
+
+ul.tree ul li {
+  margin: 0;
+  padding: 0 7px;
+  padding-left: 5ch;
+  text-indent: -4.25ch;
+  border-left:2px solid #57FED2;
+}
+
+ul.tree ul li:last-child {
+  border-left:none;
+}
+
+ul.tree ul li:before {
+  position:relative;
+  top:-0.3em;
+  height:1ch;
+  width:4ch;
+  border-bottom:2px solid #57FED2;
+  content:"";
+  display:inline-block;
+  left:-7px;
+}
+
+ul.tree li:last-child:before {
+  border-left:2px solid #57FED2;
+}
+
 
 
 /*Image Styles*/
