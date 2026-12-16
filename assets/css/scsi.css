@@ -50,6 +50,13 @@ h2 {
   clear:left;
 }
 
+h3 {
+  font-size: large;
+  font-weight: normal;
+  margin-bottom: 8px; 
+  margin-left: 24px;
+}
+
 p {
   font-size: medium;
   margin-inline-start: 16px;
@@ -57,7 +64,10 @@ p {
   white-space: pre-line;
 }
 
-h2 + p {
+h2 + p,
+h3 + p,
+h2 + ul,
+h3 + ul {
   margin-top: 0; 
 }
 
@@ -317,6 +327,8 @@ body::after {
 ul.tree, ul.tree ul {
   list-style: none;
   margin: 0;
+  margin-inline-start: 16px;
+  margin-inline-end: 16px;
   padding: 0;
 } 
 ul.tree ul {
@@ -409,4 +421,12 @@ figure img {
   border-radius: 0px;
   border-width: 0px;
   padding: 0;
+}
+
+figure.figure-aside {
+  float: right;
+}
+
+figure.figure-aside img {
+  max-height: 30vh;
 }
