@@ -7,6 +7,7 @@ body {
   /*overflow-x: hidden;*/
 }
 
+header h2,
 .separator {
   border-color: #57FED2;
   border-radius: 0;
@@ -15,6 +16,7 @@ body {
   margin-bottom: 6px;
 }
 
+header h2::after,
 .separator::after {
   content: "";
   width: inherit;
@@ -28,6 +30,10 @@ body {
 }
 
 /* header {} */
+
+main {
+  min-height: 80vh;
+}
 
 footer {
   clear: both;
