@@ -7,6 +7,37 @@ body {
   /*overflow-x: hidden;*/
 }
 
+/* Scrollbar */
+::-webkit-scrollbar {
+  background: #17201B;
+}
+
+/* ::-webkit-scrollbar-button {
+  background: #57FED2;
+} */
+
+/* ::-webkit-scrollbar-track {
+  background: #17201B;
+} */
+
+
+::-webkit-scrollbar-thumb {
+  background: #57FED2;
+  /* background-clip: padding-box; */
+  border: 8px outset #57FED2;
+  /* border-radius: 40px; */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #008282;
+  border-color: #008282;
+}
+
+::-webkit-scrollbar-corner {
+  background: #57FED2;
+  border: 2px outset #57FED2;
+}
+
 header h2,
 .separator {
   border-color: #57FED2;
