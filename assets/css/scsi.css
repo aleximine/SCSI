@@ -183,7 +183,7 @@ header #topnav {
 
 /* Style the links inside the navigation bar */
 header #topnav a {
-  color: #212121;
+  color: #17201B;
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
@@ -194,13 +194,13 @@ header #topnav a {
 /* Add a color to the active/current link */
 header #topnav > .active {
   background-color: #008282;
-  color: #F9F5FF;
+  color: whitesmoke;
 }
   
 /* Change the color of links on hover */
 header #topnav > a:hover {
-  background-color: #bbf0ff;
-  color: #212121;
+  background-color: paleturquoise;
+  color: #17201B;
   padding: 14px 24px;
 }
 
@@ -222,6 +222,7 @@ header #topnav > a:hover {
   margin: 4px;
   flex-grow: 1;
 }
+
 
 /*Remove excess border from text elements*/
 .flexbox article :first-child {
@@ -363,23 +364,17 @@ body::after {
 /* Tree Nodes */
 ul.tree, ul.tree ul {
   list-style: none;
-  margin: 0;
-  margin-inline-start: 16px;
-  margin-inline-end: 16px;
+  margin-left: 1ch;
   padding: 0;
-} 
-ul.tree ul {
-  margin-left: 10px;
 }
 
-ul.tree li {
-  text-indent: -6ch;
-  margin: 0 0 0 6ch;
+ul.tree {
+  margin-inline-start: 16px;
+  margin-inline-end: 16px;
 }
 
 ul.tree ul li {
   margin: 0;
-  padding: 0 7px;
   padding-left: 5ch;
   text-indent: -4.25ch;
   border-left:2px solid #57FED2;
