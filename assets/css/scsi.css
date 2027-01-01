@@ -250,7 +250,7 @@ header #topnav > a:hover {
 
 /* CRT Shader */
 body {
-  text-shadow: 2px 0 1px rgba(0,30,255,0.5), -2px 0 1px rgba(255,0,80,0.3), 0 0 3px;
+  text-shadow: 2px 0 1px rgba(0,30,255,0.5), -2px 0 1px rgba(255,0,80,0.3), 0 0 2px;
 }
 
 body::before {
